@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path android:fillColor="#FEF2F2" android:pathData="M0,0h120v120h-120z" />
+    <!-- Medicine Box -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#EF4444" android:strokeWidth="1.5"
+        android:pathData="M22,28 L72,28 L72,94 L22,94 Z" />
+    <path android:fillColor="#DC2626" android:pathData="M22,28 L72,28 L72,44 L22,44 Z" />
+    <!-- Medical Cross -->
+    <path android:fillColor="#DC2626" android:pathData="M43,54 L51,54 L51,78 L43,78 Z M35,62 L59,62 L59,70 L35,70 Z" />
+    <!-- Blister Pack -->
+    <path android:fillColor="#E2E8F0" android:strokeColor="#94A3B8" android:strokeWidth="1.5"
+        android:pathData="M66,46 L102,46 L102,98 L66,98 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M78,56 A5,5 0 1,1 77.9,56 Z M92,56 A5,5 0 1,1 91.9,56 Z M78,72 A5,5 0 1,1 77.9,72 Z M92,72 A5,5 0 1,1 91.9,72 Z M78,88 A5,5 0 1,1 77.9,88 Z M92,88 A5,5 0 1,1 91.9,88 Z" />
+</vector>

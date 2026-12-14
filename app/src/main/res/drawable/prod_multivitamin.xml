@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path android:fillColor="#FFFBEB" android:pathData="M0,0h120v120h-120z" />
+    <!-- Supplement Bottle -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#D97706" android:strokeWidth="1.5"
+        android:pathData="M34,40 L74,40 C78,40 82,44 82,48 L82,92 C82,96 78,100 74,100 L34,100 C30,100 26,96 26,92 L26,48 C26,44 30,40 34,40 Z" />
+    <!-- Cap -->
+    <path android:fillColor="#9F2089" android:pathData="M34,26 L74,26 L74,40 L34,40 Z" />
+    <!-- Label -->
+    <path android:fillColor="#FEF3C7" android:pathData="M28,54 L80,54 L80,84 L28,84 Z" />
+    <path android:fillColor="#D97706" android:pathData="M50,60 L58,60 L58,78 L50,78 Z M45,65 L63,65 L63,73 L45,73 Z" />
+    <!-- Capsules -->
+    <path android:fillColor="#F59E0B" android:pathData="M88,82 L100,82 C104,82 104,90 100,90 L88,90 Z" />
+    <path android:fillColor="#0D9488" android:pathData="M82,94 L94,94 C98,94 98,102 94,102 L82,102 Z" />
+</vector>

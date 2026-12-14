@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path android:fillColor="#ECFEFF" android:pathData="M0,0h120v120h-120z" />
+    <!-- Lower Clip -->
+    <path android:fillColor="#64748B" android:pathData="M28,64 L88,64 C93,64 96,68 96,73 L96,79 C96,84 92,88 86,88 L32,88 C26,88 22,84 22,78 L22,70 C22,66 25,64 28,64 Z" />
+    <!-- Upper Body -->
+    <path android:fillColor="#0F172A" android:pathData="M24,34 L88,34 C94,34 98,38 98,44 L98,62 C98,66 94,70 88,70 L28,70 C22,70 18,66 18,60 L18,40 C18,36 21,34 24,34 Z" />
+    <!-- OLED Screen -->
+    <path android:fillColor="#1E293B" android:pathData="M30,40 L76,40 L76,62 L30,62 Z" />
+    <!-- SpO2 & PR Digits -->
+    <path android:fillColor="#2DD4BF" android:pathData="M35,45 L51,45 L51,55 L35,55 Z" />
+    <path android:fillColor="#F472B6" android:pathData="M56,45 L71,45 L71,55 L56,55 Z" />
+    <!-- Button -->
+    <path android:fillColor="#FFFFFF" android:pathData="M87,47 A5,5 0 1,1 86.9,47 Z" />
+</vector>

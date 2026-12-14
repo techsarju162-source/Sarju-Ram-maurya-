@@ -1,0 +1,6 @@
+{
+  "name": "MVS Healthcare",
+  "description": "Wholesale healthcare, diagnostic devices, medicines, surgical & wellness marketplace with reseller margin sharing and live seller inventory dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path android:fillColor="#FDF2F8" android:pathData="M0,0h120v120h-120z" />
+    <!-- Brace Sleeve -->
+    <path android:fillColor="#334155" android:pathData="M40,22 L80,22 L76,98 L44,98 Z" />
+    <!-- Straps -->
+    <path android:fillColor="#9F2089" android:pathData="M36,30 L84,30 L84,40 L36,40 Z" />
+    <path android:fillColor="#9F2089" android:pathData="M38,80 L82,80 L82,90 L38,90 Z" />
+    <!-- Patella Ring -->
+    <path android:fillColor="#0D9488" android:pathData="M60,48 A12,12 0 1,1 59.9,48 Z" />
+    <path android:fillColor="#FDF2F8" android:pathData="M60,53 A7,7 0 1,1 59.9,53 Z" />
+</vector>

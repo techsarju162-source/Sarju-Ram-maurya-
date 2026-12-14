@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path android:fillColor="#F0FDFA" android:pathData="M0,0h120v120h-120z" />
+    <!-- Ear Loops -->
+    <path android:strokeColor="#94A3B8" android:strokeWidth="2.5" android:fillColor="#00000000"
+        android:pathData="M34,42 C18,42 18,76 34,76 M86,42 C102,42 102,76 86,76" />
+    <!-- Mask Body -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#0D9488" android:strokeWidth="2"
+        android:pathData="M60,26 L90,46 L84,86 C82,92 70,96 60,96 C50,96 38,92 36,86 L30,46 Z" />
+    <!-- Center Fold & Nose Clip -->
+    <path android:strokeColor="#CBD5E1" android:strokeWidth="1.5" android:pathData="M60,28 L60,94" />
+    <path android:fillColor="#0D9488" android:pathData="M54,32 L66,32 L66,36 L54,36 Z" />
+    <!-- N95 Badge -->
+    <path android:fillColor="#9F2089" android:pathData="M68,62 A7,7 0 1,1 67.9,62 Z" />
+</vector>

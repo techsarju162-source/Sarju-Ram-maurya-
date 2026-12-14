@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path android:fillColor="#F8FAFC" android:pathData="M0,0h120v120h-120z" />
+    <!-- Scale Glass Platform -->
+    <path android:fillColor="#1E293B" android:strokeColor="#0D9488" android:strokeWidth="2"
+        android:pathData="M24,22 L96,22 C100,22 104,26 104,30 L104,92 C104,96 100,100 96,100 L24,100 C20,100 16,96 16,92 L16,30 C16,26 20,22 24,22 Z" />
+    <!-- LED Display -->
+    <path android:fillColor="#0F172A" android:pathData="M42,28 L78,28 L78,42 L42,42 Z" />
+    <path android:fillColor="#38BDF8" android:pathData="M48,33 L72,33 L72,37 L48,37 Z" />
+    <!-- Metallic Sensor Strips -->
+    <path android:fillColor="#64748B" android:pathData="M28,48 L44,48 L44,88 L28,88 Z M76,48 L92,48 L92,88 L76,88 Z" />
+    <path android:fillColor="#9F2089" android:pathData="M60,64 A6,6 0 1,1 59.9,64 Z" />
+</vector>

@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path android:fillColor="#FFF1F2" android:pathData="M0,0h120v120h-120z" />
+    <!-- Lotion Bottle -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#F472B6" android:strokeWidth="1.5"
+        android:pathData="M26,44 L62,44 C66,44 70,48 70,52 L70,92 C70,96 66,100 62,100 L26,100 C22,100 18,96 18,92 L18,52 C18,48 22,44 26,44 Z" />
+    <path android:fillColor="#EC4899" android:pathData="M36,28 L52,28 L52,44 L36,44 Z" />
+    <path android:fillColor="#9F2089" android:pathData="M30,24 L58,24 L58,30 L30,30 Z" />
+    <!-- Baby Heart Emblem -->
+    <path android:fillColor="#F472B6" android:pathData="M44,64 C40,58 32,62 36,70 L44,78 L52,70 C56,62 48,58 44,64 Z" />
+    <!-- Bath Duck Thermometer -->
+    <path android:fillColor="#FACC15" android:pathData="M78,74 C78,64 88,60 94,66 C100,66 104,70 100,74 C104,82 98,92 88,92 C78,92 74,82 78,74 Z" />
+    <path android:fillColor="#F97316" android:pathData="M98,68 L106,70 L98,73 Z" />
+</vector>

@@ -1,0 +1,19 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path android:fillColor="#ECFDF5" android:pathData="M0,0h120v120h-120z" />
+    <!-- Glucometer Device -->
+    <path android:fillColor="#1E293B" android:pathData="M26,24 L62,24 C68,24 72,28 72,34 L72,82 C72,90 66,96 58,96 L30,96 C22,96 16,90 16,82 L16,34 C16,28 20,24 26,24 Z" />
+    <path android:fillColor="#D1FAE5" android:pathData="M24,32 L64,32 L64,60 L24,60 Z" />
+    <path android:fillColor="#065F46" android:pathData="M32,42 L56,42 L56,50 L32,50 Z" />
+    <path android:fillColor="#0D9488" android:pathData="M44,72 A7,7 0 1,1 43.9,72 Z" />
+    <!-- Test Strip Vial -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#94A3B8" android:strokeWidth="1.5"
+        android:pathData="M80,46 L102,46 L102,94 L80,94 Z" />
+    <path android:fillColor="#9F2089" android:pathData="M78,38 L104,38 L104,46 L78,46 Z" />
+    <path android:fillColor="#0D9488" android:pathData="M84,56 L98,56 L98,74 L84,74 Z" />
+    <!-- Strip -->
+    <path android:fillColor="#F59E0B" android:pathData="M41,96 L47,96 L47,108 L41,108 Z" />
+</vector>

@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <path android:fillColor="#F0F7FF" android:pathData="M0,0h120v120h-120z" />
+    <!-- Arm Cuff -->
+    <path android:fillColor="#1E3A8A" android:pathData="M18,46 C18,40 22,36 28,36 L44,36 L44,86 L28,86 C22,86 18,82 18,76 Z" />
+    <path android:fillColor="#3B82F6" android:pathData="M24,44 L38,44 L38,78 L24,78 Z" />
+    <!-- Tube -->
+    <path android:strokeColor="#334155" android:strokeWidth="3" android:fillColor="#00000000"
+        android:pathData="M38,84 C38,98 54,98 54,84" />
+    <!-- Monitor Body -->
+    <path android:fillColor="#FFFFFF" android:strokeColor="#CBD5E1" android:strokeWidth="1.5"
+        android:pathData="M48,26 L96,26 C100,26 104,30 104,34 L104,84 C104,88 100,92 96,92 L48,92 C44,92 40,88 40,84 L40,34 C40,30 44,26 48,26 Z" />
+    <!-- LCD Screen -->
+    <path android:fillColor="#DBEAFE" android:pathData="M48,34 L96,34 L96,68 L48,68 Z" />
+    <!-- Screen Bars -->
+    <path android:fillColor="#1E40AF" android:pathData="M56,42 L74,42 L74,47 L56,47 Z" />
+    <path android:fillColor="#0D9488" android:pathData="M56,52 L68,52 L68,57 L56,57 Z" />
+    <path android:fillColor="#9F2089" android:pathData="M80,44 A6,6 0 1,1 79.9,44 Z" />
+    <!-- Power Button -->
+    <path android:fillColor="#9F2089" android:pathData="M66,76 L78,76 C80.2,76 82,77.8 82,80 C82,82.2 80.2,84 78,84 L66,84 C63.8,84 62,82.2 62,80 C62,77.8 63.8,76 66,76 Z" />
+</vector>
